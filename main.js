@@ -1,6 +1,6 @@
 const { app, BrowserWindow, shell } = require('electron');
 
-const START_URL = 'https://app.eatmeat.online/';
+const START_URL = 'https://eatmeat.online/app/';
 const OWN = ['eatmeat-app.pages.dev', 'eatmeat.pages.dev', 'eatmeat-api.pages.dev'];
 
 function isOwn(url) {

@@ -1,18 +1,18 @@
 {
-  "name": "meetneat",
-  "productName": "Meet & Eat",
+  "name": "eatmeat",
+  "productName": "EatMeat",
   "version": "1.0.0",
-  "description": "Meet & Eat dukandar app for Windows",
+  "description": "EatMeat dukandar app for Windows",
   "main": "main.js",
-  "author": "Meet & Eat",
+  "author": "EatMeat",
   "license": "UNLICENSED",
   "scripts": {
     "start": "electron .",
     "dist": "electron-builder --win --publish never"
   },
   "build": {
-    "appId": "pk.meetneat.desktop",
-    "productName": "Meet & Eat",
+    "appId": "pk.eatmeat.desktop",
+    "productName": "EatMeat",
     "files": [
       "main.js",
       "build/icon.ico"
@@ -31,16 +31,16 @@
       "oneClick": false,
       "perMachine": false,
       "allowToChangeInstallationDirectory": true,
-      "artifactName": "MeetEat-Setup.exe",
-      "shortcutName": "Meet & Eat"
+      "artifactName": "EatMeat-Setup.exe",
+      "shortcutName": "EatMeat"
     },
     "portable": {
-      "artifactName": "MeetEat-Portable.exe"
+      "artifactName": "EatMeat-Portable.exe"
     }
   },
   "devDependencies": {
     "electron": "^31.3.0",
     "electron-builder": "^24.13.3"
   },
-  "homepage": "https://meetneat.pages.dev"
+  "homepage": "https://eatmeat.online"
 }

@@ -1,7 +1,7 @@
 const { app, BrowserWindow, shell } = require('electron');
 
-const START_URL = 'https://meetneat-app.pages.dev/';
-const OWN = ['meetneat-app.pages.dev', 'meetneat.pages.dev', 'meetneat-api.pages.dev'];
+const START_URL = 'https://app.eatmeat.online/';
+const OWN = ['eatmeat-app.pages.dev', 'eatmeat.pages.dev', 'eatmeat-api.pages.dev'];
 
 function isOwn(url) {
   try {

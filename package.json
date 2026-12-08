@@ -8,15 +8,23 @@
   "license": "UNLICENSED",
   "scripts": {
     "start": "electron .",
-    "dist": "electron-builder --win"
+    "dist": "electron-builder --win --publish never"
   },
   "build": {
     "appId": "pk.meetneat.desktop",
     "productName": "Meet & Eat",
-    "files": ["main.js", "build/icon.ico"],
-    "directories": { "output": "dist" },
+    "files": [
+      "main.js",
+      "build/icon.ico"
+    ],
+    "directories": {
+      "output": "dist"
+    },
     "win": {
-      "target": ["nsis", "portable"],
+      "target": [
+        "nsis",
+        "portable"
+      ],
       "icon": "build/icon.ico"
     },
     "nsis": {
@@ -33,5 +41,6 @@
   "devDependencies": {
     "electron": "^31.3.0",
     "electron-builder": "^24.13.3"
-  }
+  },
+  "homepage": "https://meetneat.pages.dev"
 }
